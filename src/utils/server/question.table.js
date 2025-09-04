@@ -3,7 +3,7 @@ import { db, questionTable } from "@/utils/name"
 import { tablesDB } from "./config"
 
 
-export default async function createQuestionCollection() {
+export default async function createQuestionTable() {
     // Creating Question Table
     await tablesDB.createTable(db, questionTable, questionTable, [Permission.read("any"), Permission.read("users"), Permission.create("users"), Permission.delete("users"), Permission.update("users")])
 
